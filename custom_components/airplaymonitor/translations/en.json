@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up a new Airport Express Airplay Monitor",
+        "description": "Enter the ip address of the Airport Express you want to add.",
+        "data": {
+          "ip_address": "IP address"
+        }
+      }
+    },
+    "error": {
+    },
+    "abort": {
+    }
+  }
+}

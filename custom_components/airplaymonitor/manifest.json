@@ -1,0 +1,12 @@
+{
+  "domain": "airplaymonitor",
+  "name": "AirPlay Monitor",
+  "codeowners": ["@djerik"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/djerik/airplaymonitor-ha",
+  "iot_class": "local_polling",
+  "loggers": ["pyatv", "srptools"],
+  "requirements": [],
+  "version": "0.0.1"
+}
