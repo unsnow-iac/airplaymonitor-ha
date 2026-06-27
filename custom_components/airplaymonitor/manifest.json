@@ -5,8 +5,8 @@
   "config_flow": true,
   "dependencies": [],
   "documentation": "https://github.com/djerik/airplaymonitor-ha",
+  "integration_type": "device",
   "iot_class": "local_polling",
-  "loggers": ["pyatv", "srptools"],
   "requirements": [],
-  "version": "0.0.1"
+  "version": "0.1.0"
 }

@@ -10,8 +10,10 @@
       }
     },
     "error": {
+      "cannot_connect": "Failed to connect"
     },
     "abort": {
+      "already_configured": "Device is already configured"
     }
   }
 }
